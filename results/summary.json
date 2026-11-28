@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "system": "identity",
+    "n": 158,
+    "lint_errors_in": 2997,
+    "lint_errors_out": 2997,
+    "lint_reduction_pct": 0.0,
+    "lint_clean_pct": 0.0,
+    "exact_match_pct": 0.0,
+    "normalized_match_pct": 2.5,
+    "content_exact_pct": 100.0,
+    "words_dropped_pct": 0.0,
+    "words_added_pct": 0.0
+  },
+  "prettier": {
+    "system": "prettier",
+    "n": 158,
+    "lint_errors_in": 2997,
+    "lint_errors_out": 594,
+    "lint_reduction_pct": 80.2,
+    "lint_clean_pct": 20.9,
+    "exact_match_pct": 15.2,
+    "normalized_match_pct": 19.0,
+    "content_exact_pct": 100.0,
+    "words_dropped_pct": 0.0,
+    "words_added_pct": 0.0
+  },
+  "markdownlint_fix": {
+    "system": "markdownlint_fix",
+    "n": 158,
+    "lint_errors_in": 2997,
+    "lint_errors_out": 693,
+    "lint_reduction_pct": 76.9,
+    "lint_clean_pct": 27.8,
+    "exact_match_pct": 4.4,
+    "normalized_match_pct": 10.8,
+    "content_exact_pct": 100.0,
+    "words_dropped_pct": 0.0,
+    "words_added_pct": 0.0
+  },
+  "prettier+markdownlint_fix": {
+    "system": "prettier+markdownlint_fix",
+    "n": 158,
+    "lint_errors_in": 2997,
+    "lint_errors_out": 89,
+    "lint_reduction_pct": 97.0,
+    "lint_clean_pct": 75.9,
+    "exact_match_pct": 37.3,
+    "normalized_match_pct": 46.8,
+    "content_exact_pct": 100.0,
+    "words_dropped_pct": 0.0,
+    "words_added_pct": 0.0
+  },
+  "prettier+markdownlint_fix+prettier": {
+    "system": "prettier+markdownlint_fix+prettier",
+    "n": 158,
+    "lint_errors_in": 2997,
+    "lint_errors_out": 73,
+    "lint_reduction_pct": 97.6,
+    "lint_clean_pct": 79.7,
+    "exact_match_pct": 39.9,
+    "normalized_match_pct": 50.0,
+    "content_exact_pct": 100.0,
+    "words_dropped_pct": 0.0,
+    "words_added_pct": 0.0
+  }
+}
