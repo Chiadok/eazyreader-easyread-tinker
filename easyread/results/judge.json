@@ -1,0 +1,27 @@
+{
+  "finetune_vs_base": {
+    "left_win_pct": 46.2,
+    "n_valid": 52,
+    "unparsed": 3
+  },
+  "finetune_vs_rules": {
+    "left_win_pct": 100.0,
+    "n_valid": 55,
+    "unparsed": 0
+  },
+  "finetune_vs_wall": {
+    "left_win_pct": 100.0,
+    "n_valid": 55,
+    "unparsed": 0
+  },
+  "rules_vs_wall": {
+    "left_win_pct": 98.2,
+    "n_valid": 55,
+    "unparsed": 0
+  },
+  "gold_vs_wall": {
+    "left_win_pct": 100.0,
+    "n_valid": 55,
+    "unparsed": 0
+  }
+}
