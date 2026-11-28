@@ -1,0 +1,27 @@
+{
+  "v2_vs_v1": {
+    "left_win_pct": 90.9,
+    "n_valid": 55,
+    "unparsed": 0
+  },
+  "v2_vs_base": {
+    "left_win_pct": 40.7,
+    "n_valid": 54,
+    "unparsed": 1
+  },
+  "v2_vs_rules": {
+    "left_win_pct": 100.0,
+    "n_valid": 55,
+    "unparsed": 0
+  },
+  "v2_vs_wall": {
+    "left_win_pct": 100.0,
+    "n_valid": 55,
+    "unparsed": 0
+  },
+  "v1_vs_base": {
+    "left_win_pct": 27.8,
+    "n_valid": 54,
+    "unparsed": 1
+  }
+}
