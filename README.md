@@ -4,7 +4,7 @@
 
 This is a Featured Project write-up for a small supervised fine-tune on Tinker. We trained Inkling 2 Mini, using LoRA on the official free tier (`thinkingmachines/Inkling-2-Mini:peft:65536:free`), to turn a wall of Markdown into easier reading. The model must keep every original word, in order. It may only change layout and markup: headings, short paragraphs, lists, light bold, and a TL;DR built from sentences already in the source.
 
-Free for Mac and PC, no account needed. Messy, unstructured Markdown is hard to scan in a reader. A syntax linter can tidy punctuation. It cannot decide how to restyle a document for easy reading. That is the gap this experiment tests.
+EazyReader is free for Mac and PC, with no account needed for the free version. Messy, unstructured Markdown is hard to scan in a reader. A syntax linter can tidy punctuation. It cannot decide how to restyle a document for easy reading. That is the gap this experiment tests.
 
 The first checkpoint (v1) was measured on 55 held-out documents against the prompted base model and a rule-based restyler. It kept the words but rarely used lists. A second checkpoint (v2) fixed that by giving the input a light list cue and adding more list examples. Both are compared below, with a model-judged side-by-side comparison.
 
